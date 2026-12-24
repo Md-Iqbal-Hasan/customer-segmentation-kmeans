@@ -1,0 +1,25 @@
+# Python 
+___pycache__/
+*.py[cod]
+
+# Virtual Environments
+venv/
+.venv/
+env/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Environment Variables
+.env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_store
+Thumbs.db
+
+# Temporary files
+*.log
